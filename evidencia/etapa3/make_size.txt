@@ -1,0 +1,3 @@
+arm-none-eabi-size bin/main.elf
+   text	   data	    bss	    dec	    hex	filename
+  20753	     96	  10624	  31473	   7af1	bin/main.elf
